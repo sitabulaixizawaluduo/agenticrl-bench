@@ -1,0 +1,16 @@
+tasks/rl_infra-fp8_training-areal-qwen35-dense-fp8/environment/Dockerfile
+  h_0f206e897c097a 12-13,165,167-168
+tasks/rl_infra-fp8_training-areal-qwen35-dense-fp8/tests/Dockerfile
+  h_0f206e897c097a 12-13,165,167-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "63f988766ccc386d923e1391f6cf3ad7a923863b",
+  "prompts": {},
+  "humans": {
+    "h_0f206e897c097a": {
+      "author": "sitabulaixizawaluduo <ljl2020110773@gmail.com>"
+    }
+  }
+}
